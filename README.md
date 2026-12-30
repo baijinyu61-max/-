@@ -1,6 +1,6 @@
 # 智能移动机器人课程作业二
 
-在课程的 50 柱场景中搜索无碰撞路径，再逐点构造五次 Bézier 轨迹。环境来自 [课程原仓库](https://github.com/sli-zju/Intelligent_Mobile_Robotics_Project)，检查的版本为 df1f00bc4cf181ea460a6118b5ce0a768843267c。
+在课程的 50 柱场景中搜索无碰撞路径，再逐点构造五次 Bézier 轨迹。环境来自 [课程原仓库](https://github.com/sli-zju/Intelligent_Mobile_Robotics_Project)
 
 ## 运行
 
